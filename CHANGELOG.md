@@ -10,6 +10,14 @@
 
 ## [Unreleased]
 
+### 新增
+
+- 新增 users/relation.md「FeedbackToStory」：反馈与用户故事的多对多关联记录，属性为 id、feedback_id、story_id 与审计四键
+
+### 变更
+
+- 反馈与用户故事文档迁入 users/；配对方式由同名配对改为 FeedbackToStory 关联记录
+
 ## [0.1.1] - 2026-12-20
 
 ### 变更
