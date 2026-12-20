@@ -20,7 +20,7 @@
 
 ### 变更
 
-- 用户故事与反馈均增加审计属性：created_by、updated_by（用户 UUID），created_at、updated_at（ISO 8601 日期）
+- 用户故事与反馈均增加审计属性：created_by、updated_by（用户 UUID），created_at、updated_at（ISO 8601 日期时间，带时区偏移）
 
 ### 变更
 
