@@ -10,8 +10,14 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-20
+
 ### 新增
 
 - 仓库初始化：README、index、myst 配置与许可
 - 新增 stories/index.md「用户故事」：定义（加工品、三段齐、验收可判、事实可回查）与属性（id、name、label、story.who/what/why、criteria.given/when/then）
 - 新增 feedbacks/index.md「反馈」：定义（原话、不设加工属性、同名配对）与属性（id、content）
+
+### 变更
+
+- 用户故事示例精修：`what`/`why` 收为单一能力与收益，验收判到新课本身并给出断层判定口径，`label` 由「体系诊断」改为「衔接诊断」
