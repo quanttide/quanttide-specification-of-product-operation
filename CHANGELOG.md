@@ -10,6 +10,12 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+### 变更
+
+- 用户故事与反馈均增加审计属性：created_by、updated_by（用户 UUID），created_at、updated_at（ISO 8601 日期时间，带时区偏移）
+
 ## [0.1.0] - 2026-12-20
 
 ### 新增
@@ -17,10 +23,6 @@
 - 仓库初始化：README、index、myst 配置与许可
 - 新增 stories/index.md「用户故事」：定义（加工品、三段齐、验收可判、事实可回查）与属性（id、name、label、story.who/what/why、criteria.given/when/then）
 - 新增 feedbacks/index.md「反馈」：定义（原话、不设加工属性、同名配对）与属性（id、content）
-
-### 变更
-
-- 用户故事与反馈均增加审计属性：created_by、updated_by（用户 UUID），created_at、updated_at（ISO 8601 日期时间，带时区偏移）
 
 ### 变更
 
