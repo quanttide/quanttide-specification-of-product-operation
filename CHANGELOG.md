@@ -20,4 +20,8 @@
 
 ### 变更
 
+- 用户故事与反馈均增加审计属性：created_by、updated_by（用户 UUID），created_at、updated_at（ISO 8601 日期）
+
+### 变更
+
 - 用户故事示例精修：`what`/`why` 收为单一能力与收益，验收判到新课本身并给出断层判定口径，`label` 由「体系诊断」改为「衔接诊断」
